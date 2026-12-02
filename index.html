@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио фотографа</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#about">О фотографе</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h1>Портфолио фотографа</h1>
+            <p>Бережно сохраняю важные моменты жизни в кадрах.</p>
+
+            <a href="#gallery" class="hero-button">
+                Смотреть работы →
+            </a>
+        </section>
+
+        <section id="gallery">
+            <h2>Галерея</h2>
+            <p>Кадры, к которым хочется возвращаться.</p>
+
+            <div class="gallery-filters">
+                <button type="button" data-filter="all">Все фотографии</button>
+                <button type="button" data-filter="city">Город</button>
+                <button type="button" data-filter="people">Люди</button>
+                <button type="button" data-filter="nature">Природа</button>
+            </div>
+
+            <div class="gallery"></div>
+        </section>
+
+        <section id="about">
+            <h2>О фотографе</h2>
+
+            <div class="about-content">
+                <img
+                    src="images/photographer.jpg"
+                    alt="Портрет фотографа"
+                    class="photographer-photo"
+                    width="240"
+                >
+
+                <div class="about-text">
+                    <h3>Никита Вульф</h3>
+
+                    <p>
+                        Снимаю людей, архитектуру и природу.
+                        Работаю с разными форматами фотографии,
+                        экспериментирую со светом, цветом и композицией.
+                    </p>
+
+                    <p>
+                        Предпочитаю работать с естественным освещением,
+                        экспериментировать с ракурсами и выбирать
+                        нестандартные локации.
+                    </p>
+
+                    <p>
+                        Постоянно совершенствую навыки съемки, пробую новые
+                        техники и развиваю собственный визуальный стиль.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакты</h2>
+
+            <p>
+                Для сотрудничества или приглашения на работу -
+                свяжитесь со мной удобным способом!
+            </p>
+
+           
+<div class="contact-info">
+    <p>
+        <strong>Электронная почта:</strong>
+        <a href="mailto:dizdiz552573@gmail.com">
+            dizdiz552573@gmail.com
+        </a>
+    </p>
+
+    <p>
+        <strong>Telegram:</strong>
+        <a
+            href="https://t.me/nikiwulf"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Написать в Telegram
+        </a>
+    </p>
+</div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Портфолио фотографа. Все права защищены.</p>
+    </footer>
+
+    <div
+        id="lightbox"
+        class="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Просмотр фотографии"
+        aria-hidden="true"
+    >
+        <button
+            class="lightbox-close"
+            type="button"
+            aria-label="Закрыть фотографию"
+        >
+            &times;
+        </button>
+
+        <button
+            class="lightbox-prev"
+            type="button"
+            aria-label="Предыдущая фотография"
+        >
+            &#10094;
+        </button>
+
+        <img id="lightbox-image" src="" alt="">
+
+        <button
+            class="lightbox-next"
+            type="button"
+            aria-label="Следующая фотография"
+        >
+            &#10095;
+        </button>
+    </div>
+
+    <script src="gallery-data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
